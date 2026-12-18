@@ -1,0 +1,2 @@
+GSAP 3 (gsap.min.js, ScrollTrigger.min.js) — GreenSock "Standard" license, free for commercial use.
+https://gsap.com/standard-license
